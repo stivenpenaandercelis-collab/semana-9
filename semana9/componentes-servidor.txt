@@ -1,0 +1,9 @@
+**Sistema operativo**: Software base que gestiona hardware, memoria, procesos y red. Es la plataforma donde corre Node.js.
+
+**Node.js**: Entorno que ejecuta JavaScript en el servidor. Permite código asíncrono, rápido y sin navegador.
+
+**server.js**: Archivo principal con Express. Contiene la lógica y define las rutas como '/' y '/estado'.
+
+**Puerto 3000**: Puerta virtual donde el servidor escucha peticiones. Sin puerto no hay conexión.
+
+**Logs**: Registros automáticos de eventos, accesos y errores. Sirven para depurar y auditar el servidor.
